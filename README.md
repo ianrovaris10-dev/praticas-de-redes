@@ -1,4 +1,4 @@
-# Práticas de Redes de Computadores
+#  Práticas de Redes de Computadores
 
 Repositório dedicado ao registro de estudos, atividades práticas e desenvolvimento de conhecimentos na área de **Redes de Computadores e Infraestrutura de TI**.
 
@@ -6,7 +6,7 @@ Repositório dedicado ao registro de estudos, atividades práticas e desenvolvim
 
 Documentar experiências práticas, configurações realizadas, ferramentas utilizadas e conhecimentos adquiridos durante minha formação na área de TI.
 
-## 🛠️ Atividades práticas
+##  Atividades práticas
 
 - [ ] Crimpagem de cabos Ethernet (RJ45)
 - [ ] Fusão de fibra óptica
@@ -24,7 +24,7 @@ Documentar experiências práticas, configurações realizadas, ferramentas util
 - **TCP/IP e Ethernet:** Tecnologias e protocolos utilizados na comunicação entre dispositivos.
 - **Ferramentas de diagnóstico de rede:** Testes de conectividade, identificação e análise de problemas em redes.
 
-## Sobre
+##  Sobre
 
 Estudante de Gestão da Tecnologia da Informação (GTI), interessado em Redes de Computadores, Infraestrutura de TI e Segurança da Informação.
 
