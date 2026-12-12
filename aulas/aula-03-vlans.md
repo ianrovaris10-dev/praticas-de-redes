@@ -1,34 +1,21 @@
-# Configuração de VLANs em Switches e Roteadores
+# Aula 03 – Segmentação de Redes com VLANs Cisco
 
-Durante a aula prática no SENAI, realizei configurações de redes utilizando equipamentos Cisco, com foco na criação e segmentação de VLANs em switches e roteadores.
+Durante as atividades práticas realizadas no SENAI, foram desenvolvidas configurações de redes utilizando equipamentos físicos Cisco, com foco na segmentação lógica, comunicação entre redes e gerenciamento dos dispositivos.
 
-### Atividades realizadas
+A atividade envolveu a implementação de quatro VLANs, destinadas aos setores Administrativo, Compras, Engenharia e TI, utilizando switches e roteadores para estruturar a comunicação entre os diferentes segmentos da rede.
 
-- Criação e identificação de VLANs:
-  - VLAN 10 – ALUNOS
-  - VLAN 20 – PROFESSORES
-- Configuração de portas do switch no modo Access.
-- Associação de portas às respectivas VLANs.
-- Configuração de subinterfaces no roteador para comunicação entre diferentes VLANs.
-- Implementação do protocolo IEEE 802.1Q utilizando encapsulamento `dot1Q`.
-- Configuração de endereços IP nas subinterfaces:
-  - VLAN 10: `192.168.10.1/24`
-  - VLAN 20: `192.168.20.1/24`
-- Ativação de interfaces utilizando `no shutdown`.
-- Utilização de comandos de verificação e gerenciamento das configurações dos equipamentos.
+Também foram realizadas configurações de roteamento Inter-VLAN por meio de subinterfaces, utilizando o padrão IEEE 802.1Q para identificação e transporte do tráfego entre VLANs. No roteador, foram configurados endereçamentos IP e serviços DHCP para distribuição automática de endereços aos dispositivos das redes correspondentes.
 
-### Conceitos praticados
+Como parte da administração da infraestrutura, foram implementados mecanismos de autenticação e acesso remoto via SSH, além de configurações de segurança e gerenciamento dos equipamentos.
 
-**VLAN (Virtual Local Area Network):** permite dividir uma rede física em redes lógicas independentes, melhorando a organização e a segmentação da rede.
+**Principais tecnologias e conceitos aplicados:**
+- VLAN e segmentação lógica de redes;
+- Roteamento Inter-VLAN (Router-on-a-Stick);
+- IEEE 802.1Q e Trunk;
+- DHCP;
+- SSH e gerenciamento remoto;
+- Configuração de switches e roteadores Cisco.
 
-**Inter-VLAN Routing:** permite a comunicação entre dispositivos que pertencem a VLANs diferentes, utilizando um roteador.
+**Equipamentos utilizados:** Roteador Cisco 2911 e Switch Cisco 2960.
 
-**Trunk e IEEE 802.1Q:** permitem transportar o tráfego de múltiplas VLANs através de uma mesma conexão.
-
-**Subinterfaces:** possibilitam configurar diferentes redes lógicas em uma única interface física do roteador.
-
-### Objetivo da prática
-
-Compreender na prática como funciona a segmentação de redes, a configuração de VLANs e a comunicação entre diferentes redes utilizando switches e roteadores Cisco.
-
-**Tecnologias e ferramentas:** Cisco IOS, switches, roteadores, VLAN, IEEE 802.1Q e PuTTY.
+**Objetivo:** Aplicar conceitos de segmentação e gerenciamento de redes em um ambiente físico, compreendendo a integração entre switches, roteadores e serviços de infraestrutura de rede.
