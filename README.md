@@ -2,7 +2,7 @@
 
 Repositório dedicado ao registro de estudos, atividades práticas e desenvolvimento de conhecimentos na área de **Redes de Computadores e Infraestrutura de TI**.
 
-## 🎯 Objetivo
+##  Objetivo
 
 Documentar experiências práticas, configurações realizadas, ferramentas utilizadas e conhecimentos adquiridos durante minha formação na área de TI.
 
@@ -16,7 +16,7 @@ Documentar experiências práticas, configurações realizadas, ferramentas util
 - [ ] Práticas com sistemas Linux
 - [ ] Estudos sobre protocolos e modelos de comunicação
 
-## 🛠️ Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 - **Cisco Packet Tracer:** Simulação, configuração e testes de redes de computadores.
 - **Linux:** Utilização de sistemas operacionais e comandos para administração de ambientes.
@@ -24,7 +24,7 @@ Documentar experiências práticas, configurações realizadas, ferramentas util
 - **TCP/IP e Ethernet:** Tecnologias e protocolos utilizados na comunicação entre dispositivos.
 - **Ferramentas de diagnóstico de rede:** Testes de conectividade, identificação e análise de problemas em redes.
 
-## 👨‍💻 Sobre
+## Sobre
 
 Estudante de Gestão da Tecnologia da Informação (GTI), interessado em Redes de Computadores, Infraestrutura de TI e Segurança da Informação.
 
